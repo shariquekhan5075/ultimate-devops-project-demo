@@ -31,7 +31,7 @@ spec:
       serviceAccountName: opentelemetry-demo
       containers:
         - name: productcatalogservice
-          image: abhishekf5/product-catalog:13134113508
+          image: shariquedev0ps/product-catalog:48749068661
           imagePullPolicy: IfNotPresent
           ports:
             
